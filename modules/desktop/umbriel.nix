@@ -35,7 +35,6 @@ in
           prettyName = "Umbriel";
           comment = "Umbriel compositor managed by UWSM";
           binPath = "/run/current-system/sw/bin/umbriel";
-          extraArgs = [ "--session" ];
         };
       };
     };
