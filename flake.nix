@@ -19,6 +19,15 @@
     lenny-fingerprint.url = "github:ahbnr/nixos-06cb-009a-fingerprint-sensor";
     lenny-fingerprint.inputs.nixpkgs.follows = "nixpkgs";
 
+    # Noctalia
+    luciole.url = "github:noctalia-dev/luciole";
+    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter";
+    umbriel = {
+      # type = "git";
+      url = "git+https://github.com/noctalia-dev/umbriel";
+      # submodules = true;
+    };
+
     # Packages
     catppuccin.url = "github:catppuccin/nix/release-26.05";
     # cosmic = {
@@ -38,15 +47,9 @@
       url = "github:sodiboo/niri-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-    noctalia-greeter.url = "github:noctalia-dev/noctalia-greeter";
     sops-nix = {
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
-    };
-    umbriel = {
-      # type = "git";
-      url = "git+https://github.com/noctalia-dev/umbriel";
-      # submodules = true;
     };
     xdg-desktop-portal-umbriel.url = "github:noctalia-dev/xdg-desktop-portal-umbriel";
     vscode-server.url = "github:nix-community/nixos-vscode-server";

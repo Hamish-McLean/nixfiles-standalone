@@ -5,6 +5,7 @@ _: {
     ./gnome.nix
     ./hyprland.nix
     ./kde.nix
+    ./luciole.nix
     ./niri.nix
     ./noctalia-drive-health.nix
     ./noctalia-greeter.nix

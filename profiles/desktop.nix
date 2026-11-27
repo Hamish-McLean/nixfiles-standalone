@@ -16,6 +16,7 @@ in
 
   config = mkIf cfg.enable {
     custom.modules.desktop = mkDefault {
+      luciole.enable = true;
       niri.enable = true;
       noctalia-greeter.enable = true;
     };
@@ -30,7 +31,7 @@ in
     custom.modules.network = mkDefault {
       # libredns.enable = true;
       opensnitch.enable = false;
-      stevenblack.enable = true;
+      stevenblack.enable = false;
     };
 
     boot.plymouth.enable = mkDefault true;
