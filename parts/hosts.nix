@@ -21,6 +21,8 @@ let
 in
 {
   flake.nixosConfigurations = {
+    Concorde = mkHost "x86_64-linux" "Concorde";
+
     Lenny = mkHost "x86_64-linux" "Lenny";
 
     Radagast = mkHost "x86_64-linux" "Radagast";
