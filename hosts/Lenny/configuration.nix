@@ -14,6 +14,10 @@
     laptop.enable = true;
   };
 
+  custom.modules = {
+    desktop.umbriel.enable = true;
+  };
+
   # Bootloader
   boot.loader = {
     efi.canTouchEfiVariables = true;
@@ -24,11 +28,16 @@
 
   services.dbus.enable = true;
 
+  services.openssh = {
+    enable = true;
+    settings = {
+      PermitRootLogin = "prohibit-password";
+      PasswordAuthentication = false;
+    };
+  };
+
   # Enable touchpad support (enabled default in most desktopManager).
   # services.xserver.libinput.enable = true;
-
-  # Flatpaks
-  services.flatpak.enable = true;
 
   users.users.cycad.packages = with pkgs; [
     # bitwarden-desktop # Requires insecure electron package in nixpkgs 26.05
