@@ -9,6 +9,11 @@ _: {
     network.wakeOnLan.enable = true;
   };
 
+  boot.loader = {
+    systemd-boot.enable = true;
+    efi.canTouchEfiVariables = true;
+  };
+
   networking.hostName = "Concorde";
 
   services.openssh.enable = true;
