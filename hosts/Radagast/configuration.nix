@@ -8,6 +8,7 @@ _: {
 
   custom.modules = {
     desktop = {
+      niri.enable = false;
       noctalia-drive-health.enable = true;
       sunshine.enable = true;
       umbriel.enable = true;

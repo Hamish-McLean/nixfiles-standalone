@@ -25,7 +25,7 @@ in
           scheme = "Synced";
         };
         output.name = "DP-2";
-        session.default = "Niri (UWSM)";
+        # session.default = "Niri (UWSM)";
         user.default = "cycad";
       };
     };
