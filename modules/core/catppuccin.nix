@@ -19,6 +19,7 @@ in
   config = lib.mkIf cfg.enable {
     catppuccin = {
       accent = "sapphire";
+      autoEnable = true;
       cache.enable = true; # Catppuccin's binary cache
       enable = true;
       flavor = "mocha";
