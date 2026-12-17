@@ -17,8 +17,9 @@ in
   config = mkIf cfg.enable {
     custom.modules.desktop = mkDefault {
       luciole.enable = true;
-      niri.enable = true;
+      niri.enable = false;
       noctalia-greeter.enable = true;
+      umbriel.enable = true;
     };
 
     custom.modules.hardware = mkDefault {
@@ -42,7 +43,7 @@ in
       # ladybird.enable = mkDefault true;
     };
 
-    services.flatpak.enable = mkDefault true;
+    services.flatpak.enable = mkDefault false;
 
     virtualisation.waydroid.enable = true;
   };
