@@ -18,6 +18,7 @@ in
       curl
       dix
       git
+      jq
       nano
       nixd
       nixfmt
