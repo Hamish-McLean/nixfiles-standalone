@@ -41,6 +41,7 @@ in
       gamescopeSession.enable = true;
       localNetworkGameTransfers.openFirewall = true;
       package = pkgs.unstable.steam;
+      remotePlay.openFirewall = true;
     };
     programs.gamemode.enable = true;
     programs.gamescope.enable = true;
