@@ -2,10 +2,6 @@
 default:
     @just --list
 
-# Build NixOS configuration
-build:
-    nh os build .
-
 # Check code-quality and validate flake evaluation
 check:
     statix check . --ignore ".direnv,result,result-*"
@@ -24,15 +20,23 @@ fmt:
 inspect:
   nix-inspect --expr 'builtins.getFlake "{{justfile_directory()}}"'
 
-# Switch to new NixOS configuration
-switch:
-    nh os switch .
+# Update all flake inputs and test evaluation
+update:
+    nix flake update
+    just check
 
 # Test NixOS configuration
 test:
     nh os test .
 
-# Update all flake inputs and test evaluation
-update:
-    nix flake update
-    just check
+# Build NixOS configuration
+build:
+    nh os build .
+
+# Switch to new NixOS configuration
+switch:
+    nh os switch .
+
+# Deploy NixOS configuration to remote host
+deploy host:
+  nh os switch --target-host {{host}} .#{{host}}
