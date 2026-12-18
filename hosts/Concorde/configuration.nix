@@ -7,6 +7,13 @@ _: {
 
   custom.modules = {
     network.wakeOnLan.enable = true;
+    services = {
+      audiobookshelf.enable = true;
+      containers = {
+        enable = true;
+        externalInterface = "eno1";
+      };
+    };
   };
 
   boot.loader = {
