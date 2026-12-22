@@ -41,6 +41,7 @@ in
       firefox.enable = mkDefault true;
       kdeconnect.enable = mkDefault true;
       # ladybird.enable = mkDefault true;
+      localsend.enable = mkDefault true;
     };
 
     services.flatpak.enable = mkDefault false;
