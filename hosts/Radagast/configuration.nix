@@ -7,11 +7,10 @@ _: {
   };
 
   custom.modules = {
+    core.lix.enable = true;
     desktop = {
-      niri.enable = false;
       noctalia-drive-health.enable = true;
       sunshine.enable = true;
-      umbriel.enable = true;
     };
     hardware.nvidiaGTX1080.enable = true;
     network.wakeOnLan.enable = true;

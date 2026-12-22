@@ -15,7 +15,7 @@
   };
 
   custom.modules = {
-    desktop.umbriel.enable = true;
+    core.lix.enable = true;
   };
 
   # Bootloader
